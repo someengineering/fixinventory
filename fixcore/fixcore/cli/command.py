@@ -231,7 +231,7 @@ class SearchPart(SearchCLIPart):
     Filters have the form `path op value`.
     - `path` is the complete path of names in the json structure combined with a dot (e.g. reported.cpu_count).
 
-      In case the path contains elements, that are not json conform,
+      In case the path contains elements, that are not json conformant,
       they can be put into backticks (e.g. foo.bla.\\`:-)\\`.baz).
     - `operator` is one of: `<=`, `>=`, `>`, `<`, `==`, `!=`, `=~`, `!~`, `in`, `not in`.
 
@@ -4612,7 +4612,7 @@ class ConfigsCommand(CLICommand):
     ## Parameters
     - cfg_id [mandatory]: The identifier of the configuration.
     - prop: the path of the property to set. Nested properties can be accessed via `.`.
-    - value: the value of the property path to set. It can be any json conform element.
+    - value: the value of the property path to set. It can be any json conformant element.
     - path: the path of the file that holds the configuration to update.
 
     ## Examples

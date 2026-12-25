@@ -269,7 +269,7 @@ def collect_matching_statements(
     source_arn: Optional[str] = None,
 ) -> List[Tuple[StatementDetail, List[ResourceConstraint]]]:
     """
-    resoruce based policies contain principal field and need to be handled differently
+    resource based policies contain principal field and need to be handled differently
     """
     results: List[Tuple[StatementDetail, List[ResourceConstraint]]] = []
 

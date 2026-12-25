@@ -181,7 +181,7 @@ def test_replace_nodes(person_model: Model) -> None:
     meta = {"metadata": {"replace": True}}
     builder.add_from_json({"id": "root", "reported": {"kind": "graph_root"}})
     builder.add_from_json({"id": "cloud", "reported": {"id": "cloud", "kind": "cloud"}, **meta})
-    # add a node above the replace node -> shoud be added to the graph
+    # add a node above the replace node -> should be added to the graph
     builder.add_from_json({"id": "any_foo", "reported": {"id": "any_foo", "kind": "any_foo"}})
     builder.add_from_json({"from": "root", "to": "any_foo"})
     # also mark account and region as replace node -> the flags should be ignored!

@@ -45,7 +45,7 @@ def add_args(arg_parser: ArgumentParser) -> None:
     )
     group.add_argument(
         "--trace",
-        help="Trage logging",
+        help="Trace logging",
         dest="trace",
         action="store_true",
         default=False,

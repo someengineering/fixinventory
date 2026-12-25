@@ -58,7 +58,7 @@ def from_str_to_typed(config_type: str, value: str) -> Any:
     try:
         return type_mapping[config_type](value)  # type: ignore
     except Exception as e:
-        log.warning(f"An error occured while typing value: {e}")
+        log.warning(f"An error occurred while typing value: {e}")
         return None
 
 

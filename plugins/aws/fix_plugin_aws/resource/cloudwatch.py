@@ -784,7 +784,7 @@ def update_resource_metrics(
                 if stat_name:
                     resource._resource_usage[name][str(stat_name)] = value
             except KeyError as e:
-                log.warning(f"An error occured while setting metric values: {e}")
+                log.warning(f"An error occurred while setting metric values: {e}")
                 raise
 
 
