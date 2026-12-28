@@ -650,7 +650,7 @@ ultra_disk_sku_info = {
 
 ultra_disk_sku_info.update({size: {"maxIOPS": 400000, "maxThroughput": 10000} for size in range(1024, 65537, 1024)})
 
-# Map for mathcing location between Azure API and pricing API
+# Map for matching location between Azure API and pricing API
 pricing_lookup_locations = {
     "australiacentral": "australia-central",
     "australiaeast": "australia-east",

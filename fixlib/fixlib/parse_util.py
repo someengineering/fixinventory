@@ -61,7 +61,7 @@ literal_dp = regex("[A-Za-z0-9][A-Za-z0-9_\\-]*")
 # - simple props: foo, bla, bar
 # - nested props: foo.bla.bar
 # - array props: foo[*].bla[0].bar[1]
-# - props with non json conform keys: foo.bla.`:-)`.bar
+# - props with non json conformant keys: foo.bla.`:-)`.bar
 variable_dp_backtick_allowed = regex(r"[^`]+")
 variable_dp_backtick = backtick_dp + variable_dp_backtick_allowed + backtick_dp
 variable_dp_part_string = regex("[A-Za-z_][A-Za-z0-9_\\-]*")

@@ -119,7 +119,7 @@ class AzureContainerServiceFleet(MicrosoftResource):
             try:
                 self._cluster_resource_ids = [item["properties"]["clusterResourceId"] for item in items]
             except KeyError as e:
-                log.warning(f"An error occured while taking cluster id: {e}")
+                log.warning(f"An error occurred while taking cluster id: {e}")
 
         graph_builder.submit_work(service_name, collect_fleets)
 

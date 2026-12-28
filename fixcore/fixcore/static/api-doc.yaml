@@ -351,7 +351,7 @@ paths:
             example:
               # TODO: is there a way to show ndjson instead of json?
               [
-                { "id": "a", "data": { "kind": "loadbalancer", "ip": "1.2.3.4", "mathod": "roundrobin" } },
+                { "id": "a", "data": { "kind": "loadbalancer", "ip": "1.2.3.4", "method": "roundrobin" } },
                 { "id": "b", "data": { "kind": "compute_instance", "machine_type": "gt-5", "cores": 24 } },
                 { "from": "a", "to": "b", "edge_type": "default" },
                 { "id": "c", "data": { "kind": "compute_instance", "machine_type": "gt-5", "cores": 24 } },
@@ -440,7 +440,7 @@ paths:
             example:
               # TODO: is there a way to show ndjson instead of json?
               [
-                { "id": "a", "data": { "kind": "loadbalancer", "ip": "1.2.3.4", "mathod": "roundrobin" } },
+                { "id": "a", "data": { "kind": "loadbalancer", "ip": "1.2.3.4", "method": "roundrobin" } },
                 { "id": "b", "data": { "kind": "compute_instance", "machine_type": "gt-5", "cores": 24 } },
                 { "from": "a", "to": "b", "edge_type": "default" },
                 { "id": "c", "data": { "kind": "compute_instance", "machine_type": "gt-5", "cores": 24 } },
@@ -2263,7 +2263,7 @@ paths:
           in: query
           description: |
             This parameter can be used to turn off config validation.
-            In case it is not defined or not set to false, every configuaration value is validated.
+            In case it is not defined or not set to false, every configuration value is validated.
           schema:
             type: boolean
         - name: dry_run
@@ -2311,7 +2311,7 @@ paths:
           in: query
           description: |
             This parameter can be used to turn off config validation.
-            In case it is not defined or not set to false, every configuaration value is validated.
+            In case it is not defined or not set to false, every configuration value is validated.
           schema:
             type: boolean
         - name: dry_run
@@ -3693,7 +3693,7 @@ components:
           description: |
             True, if an external entity should validate a config change.
             In this case fixcore is emitting a task on the task queue of type validate_config.
-            It expectes a listener to pickup this task and report back, if the configuration is valid or not.
+            It expects a listener to pickup this task and report back, if the configuration is valid or not.
           type: boolean
     Kind:
       description: "Definition of a kind"

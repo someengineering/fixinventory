@@ -39,7 +39,7 @@ class MetricRequestError(HttpResponseError):
 def is_retryable_exception(e: Exception) -> bool:
     # If we receive a metric request error, then repeat the request
     if isinstance(e, MetricRequestError):
-        log.debug(f"Azure Metric request error occured, retrying: {e}")
+        log.debug(f"Azure Metric request error occurred, retrying: {e}")
         return True
     if isinstance(e, HttpResponseError):
         error_code = getattr(e.error, "code", None)

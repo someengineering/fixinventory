@@ -89,7 +89,7 @@ def get_ip_address_type(ip_address: str) -> str:
         address_type_map = {4: "ipv4", 6: "ipv6"}
         return address_type_map[version]
     except Exception as e:
-        log.warning(f"An error occured while setting ip address version: {e}")
+        log.warning(f"An error occurred while setting ip address version: {e}")
         return ""
 
 
@@ -1872,7 +1872,7 @@ class GcpForwardingRule(GcpResource, BaseLoadBalancer):
                                         for instance_name in instance_group._group_instance_names or []:
                                             self.backends.append(instance_name)
                             except Exception as e:
-                                log.warning(f"An error occured while setting backends property: {e}")
+                                log.warning(f"An error occurred while setting backends property: {e}")
 
 
 @define(eq=False, slots=False)

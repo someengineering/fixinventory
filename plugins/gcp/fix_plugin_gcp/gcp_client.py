@@ -75,7 +75,7 @@ class GcpApiSpec:
     def _get_identifier(self) -> str:
         return (
             self.get_identifier or self.accessors[-1][:-1]
-        )  # Poor persons `singularize(), i.e. ["vpnTunnels"] -> "vpnTunnel"`
+        )  # Poor person's `singularize(), i.e. ["vpnTunnels"] -> "vpnTunnel"`
 
     @property
     def _delete_identifier(self) -> str:

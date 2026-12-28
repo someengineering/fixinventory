@@ -780,7 +780,7 @@ class AzureSqlServerManagedInstanceDatabase(MicrosoftResource, BaseDatabase):
                     else:
                         self.volume_encrypted = False
                 except KeyError as e:
-                    log.warning(f"An error occured while setting volume_encrypted: {e}")
+                    log.warning(f"An error occurred while setting volume_encrypted: {e}")
 
             graph_builder.submit_work(service_name, set_encryption_status)
 

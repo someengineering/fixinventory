@@ -114,7 +114,7 @@ class ConfigHandlerService(ConfigHandler, Service):
             Json, merge_json_elements(conf.config, overrides) if overrides and apply_overrides else conf.config
         )
 
-        # reslove env vars
+        # resolve env vars
         # we do not want to resolve env vars if the config is to be shown to the user when editing,
         # otherwise sensitive data might be exposed
         if resolve_env_vars:
